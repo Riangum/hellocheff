@@ -1,0 +1,272 @@
+body{
+ padding:0 ;
+margin:0 ;
+box-sizing:border-box ;
+}
+.page1{
+height:100vh ;
+width:100% ;
+background-color: beige;
+}
+.navbar{
+height:15% ;
+width:100% ;
+display: flex;
+justify-content:flex-end ;
+}
+.list{
+height:100%;
+width:60% ;
+display:flex ;
+justify-content:flex-end ;
+}
+.list li{
+list-style:none ;
+margin:10px ;
+margin-top:16px ;
+font-size:25px ;
+font-weight:600 ;
+}
+
+.list button{
+margin-right: 20px;
+height:50% ;
+width:20% ;
+background-color:orangered ;
+border:none ;
+border-radius:40px ;
+color:white ;
+font-size:20px ;
+font-weight:500 ;
+
+}
+.container{
+height:85% ;
+width:100% ;
+display: flex;
+}
+.left{
+height:100% ;
+width: 50%;
+}
+.left h5{
+font-size:30px ;
+margin-left:40px ;
+}
+.left h1{
+font-size:70px ;
+margin-left:40px ;
+}
+.left img{
+height:18% ;
+width:50% ;
+margin-left:40px ;
+margin-top:-50px ;
+}
+.left p{
+font-size:30px ;
+margin-left: 40px;
+margin-top: -10px;
+
+}
+.left button{
+height:10% ;
+width:40% ;
+background-color:orangered ;
+border-radius: 30px;
+border:none ;
+color:white ;
+font-size:20px ;
+margin-left:40px ;
+
+}
+.left h6{
+font-size:20px ;
+margin-left:40px ;
+
+}
+.right {
+height: 100%;
+width:50% ;
+display: flex;
+justify-content:center ;
+align-items: center;
+}
+.right video{
+height:90% ;
+width:90% ;
+}
+.page2{
+height: 100vh;
+ width:100% ;   
+}
+.page2 h1{
+font-size:40px ;
+text-decoration: underline 4px yellow;
+ 
+}
+.frame{
+height: 50%;
+width:100% ;
+display: flex;
+justify-content:space-evenly ;
+align-items: center;
+ 
+}
+
+
+
+.page3{
+height:100vh ;
+width:100% ;
+}
+.main3{
+    height:70%;
+    width: 100%;
+    display: flex;
+    /* background-color: blue; */
+}
+.img1{
+    height: 100%;
+    width: 50%;
+    /* background-color: black; */
+}
+
+.img1 img{
+    height: 90%;
+    width: 60%;
+    margin-top: 20px ;
+    margin-left: 20%;
+}
+.right1{
+    height: 100%;
+    width: 50%;
+    display: flex;
+     flex-direction:column ;
+}
+
+.right1 h1{
+font-size:40px;
+text-decoration:underline 4px yellow;
+}
+.right1 p{
+  font-size:40px ;  
+}
+.right1 img{
+font-size:50px ;
+
+}
+
+.right1 button{
+background-color:rgb(136, 43, 9) ;
+height: 15%;
+width:25% ;
+border-radius:80px ;
+margin: top 20px; ;
+color:white ;
+font-size:30px ;
+
+margin-right:100% ;
+}
+.page4{
+ height:100vh ;  
+ width:100% ; 
+ 
+}
+ .main1 {
+height:35% ;
+width:100% ;
+display:flex start ;
+
+align-items: center;
+flex-direction: column;
+
+}
+.main1 h1{
+font-size:80px ;
+text-decoration: underline 10px burlywood ;
+ 
+} 
+.main1 p{
+font-size:40px ;
+
+}
+.main1 button{
+
+margin-top:60px ;
+height:30% ;
+width:20% ;
+border-radius:50px ;
+font-size:40px ;
+font-weight:30px ;
+background-color: rgb(207, 78, 3);
+color:white ;
+}
+.main2 {
+height:65% ;
+width:100% ;
+
+display: flex;
+justify-content: space-evenly;
+align-items: center;
+
+}
+.page5{
+height:100vh ;
+width:100% ;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+.img1{
+height:30% ;
+margin-left: 30%;
+background-repeat: no-repeat;
+width:100% ;
+background-image:url(/images/addons-dessert-desktop\ \(5\).webp) ;
+background-size: cover;
+
+
+}
+.page5 h1{
+    /* margin-bottom: -150px; */
+    margin-top:60px ;
+font-size: 50px;
+
+}
+.page5 p{
+font-size:40px ;
+margin-top:60px ;
+}
+.page5 button{
+  height:60px ;
+   width:90px ;
+background-color: rgb(207, 84, 13);
+color:white ;
+border-radius:5px ;
+margin-left:40px ;
+}
+.front1{
+height:50vh ;
+width:100% ;
+background-color:yellowgreen ;
+display: flex;
+flex-direction: column;
+}
+.front1 h1{
+font-size:60px ;
+margin-left:50px ;
+text-decoration:underline 8px burlywood;
+}
+.front1 p{
+margin-left:50px ;
+font-size:30px ;
+}
+.front1 h2{
+margin-left:60px ;
+font-size:40px ;
+}
+.front1 button{
+display:flex ;
+}
